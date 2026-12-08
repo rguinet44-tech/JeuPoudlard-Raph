@@ -13,3 +13,4 @@ TESTER LE JEU :
  - OU dans le terminal :  javac -d out src/*.java   puis   java -cp out Main
 
 Ne modifiez rien avant le debut de la formation !
+Binôme : Lucie
