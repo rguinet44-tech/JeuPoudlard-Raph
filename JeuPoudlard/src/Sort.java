@@ -12,7 +12,7 @@ public class Sort {
 
     // Puissance de base du sort (TP conflit : ligne 15)
     // Valeur de depart : 30
-    private int degats = 30;
+    private int degats = 50;
 
     public Sort(String nom, int bonus) {
         this.nom = nom;
